@@ -5,12 +5,13 @@ header {
     justify-content: space-between;
     border-bottom: 3px solid #131054;
     color: #131054;
-    padding-left: 40px;
-    padding-right: 20px;
+    padding-left: 10vw;
+    padding-right: 10vw;
 }
 
 #logo {
-    width: 210px;
+    width: 25vw;
+    height: 7vh;
 }
 
 #logo1 {
@@ -271,6 +272,7 @@ path {
 
 .custom-border {
     position: absolute;
+    top: -12px;
 }
 
 .table {
