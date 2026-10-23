@@ -303,9 +303,9 @@ blends in nicely with the information section */
 .right-of-table::before {
     content: "";
     position: absolute;
-    height: 80%;
+    height: 120%;
     width: 106%;
-    top: 3px;
+    top: -3px;
     left: 5px;
     z-index: -1;
     background-color: #E6E6FA;
