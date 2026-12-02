@@ -1,6 +1,6 @@
 ## This will be the repository for my HTML and CSS endeavours/practice. 
 
-The "bank-statement" in particular showcases a lot of the skills I have learnt over time, and acts as a sort of culmination of a lot of the skills I have learnt, as well as showcasing some new ones such as the usage of SVGs for custom borders. 
+The "bank-statement" project in particular acts as a culmination of a lot of the HTML and CSS skills I have learnt over time as well as showcasing some new ones such as the usage of SVGs for custom borders. 
 
 Inside the "other-projects" folder you will find projects focused on one or two key skills such as video integration, different layouts, links and images, etc. The projects there serve as consolidation and proof of knowledge. 
 
